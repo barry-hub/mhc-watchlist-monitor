@@ -44,7 +44,6 @@ def send_telegram(text: str) -> bool:
     if not token:
         print("[ERROR] TELEGRAM_BOT_TOKEN is not set.")
         return False
-        
 
     url = f"https://api.telegram.org/bot{token}/sendMessage"
     payload = json.dumps({
@@ -58,9 +57,14 @@ def send_telegram(text: str) -> bool:
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        return resp.status == 200
-
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            return resp.status == 200
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")
+        print(f"[ERROR] Telegram HTTP {exc.code}: {body}")
+        return False
+        
 
 def ping_healthcheck() -> None:
     hc_url = os.getenv("HEALTHCHECK_URL", "").strip()
