@@ -74,7 +74,7 @@ def send_telegram(text: str) -> bool:
         body = exc.read().decode("utf-8", errors="replace")
         print(f"[ERROR] Telegram HTTP {exc.code}: {body}")
         return False
-        
+
 
 def ping_healthcheck() -> None:
     hc_url = os.getenv("HEALTHCHECK_URL", "").strip()
