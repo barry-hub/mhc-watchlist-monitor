@@ -24,7 +24,7 @@ jobs:
           HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
           PROXIMITY_PCT: "2.0"
           COOLDOWN_HOURS: "4.0"
-          MODE: "alert"
+          MODE: "digest"
           # MODE: ${{ (github.event.schedule == '30 7 * * *' || github.event.schedule == '0 20 * * *') && 'digest' || 'alert' }}
         run: python3 mhc_monitor.py
 
