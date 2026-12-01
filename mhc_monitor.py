@@ -5,11 +5,13 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
 DEFAULT_CHAT_ID = "670151789"
 STATE_FILE = "mhc_alert_state.json"
+PRICES_FILE = "mhc_latest_prices.json"
 
 YAHOO_MAP = {
     "GOLD": "GC=F",
@@ -46,7 +48,6 @@ def send_telegram(text: str) -> bool:
         print("[ERROR] TELEGRAM_BOT_TOKEN is not set.")
         return False
 
-    # Quick token check via getMe
     try:
         me_url = f"https://api.telegram.org/bot{token}/getMe"
         with urllib.request.urlopen(me_url, timeout=10) as me_resp:
@@ -131,26 +132,46 @@ def load_watchlist() -> list[dict]:
         return FALLBACK_SETUPS
 
 
-def extract_zones(text: str) -> list[tuple[float, float]]:
+def _parse_num(raw: str, suffix: str = "") -> float:
+    val = float(raw.replace(",", ""))
+    if suffix.lower() == "k":
+        val *= 1000.0
+    return val
+
+
+def extract_zones(text: str, ref_price: float) -> list[tuple[float, float]]:
     if not text:
         return []
-    cleaned = re.sub(r"(\d+(?:\.\d+)?)\s*[Kk]\b", lambda m: str(float(m.group(1)) * 1000), text)
+    # Strip date patterns like 11-2026, 2026-11, 12/01/2026
+    cleaned = re.sub(r"\b(?:\d{1,2}[-/]\d{4}|\d{4}[-/]\d{1,2}(?:[-/]\d{1,2})?)\b", " ", text)
     zones: list[tuple[float, float]] = []
     used: list[tuple[int, int]] = []
 
-    for m in re.finditer(r"\$?(\d+(?:,\d{3})*(?:\.\d+)?)\s*[-–]\s*\$?(\d+(?:,\d{3})*(?:\.\d+)?)", cleaned):
-        lo = float(m.group(1).replace(",", ""))
-        hi = float(m.group(2).replace(",", ""))
-        if lo > 0 and hi > 0:
-            zones.append((min(lo, hi), max(lo, hi)))
-            used.append(m.span())
+    # 1. Range patterns (e.g., 67k-70k, 67-70k, 69.39-69.46)
+    for m in re.finditer(r"(?<!\d)\$?(\d[\d,]*(?:\.\d+)?)\s*([kK]?)\s*[-–—]\s*\$?(\d[\d,]*(?:\.\d+)?)\s*([kK]?)(?!\d)", cleaned):
+        s1, suf1, s2, suf2 = m.group(1), m.group(2), m.group(3), m.group(4)
+        if not suf1 and suf2:
+            suf1 = suf2
+        v1 = _parse_num(s1, suf1)
+        v2 = _parse_num(s2, suf2)
+        lo, hi = min(v1, v2), max(v1, v2)
+        if lo <= 0 or hi / lo > 2.5:
+            continue
+        if ref_price > 0 and not (ref_price * 0.25 <= lo <= ref_price * 4.0):
+            continue
+        zones.append((lo, hi))
+        used.append(m.span())
 
-    for m in re.finditer(r"(?<![A-Za-z0-9.])\$?(\d+(?:,\d{3})*(?:\.\d+)?)(?![%xXmMbBkK])", cleaned):
+    # 2. Standalone numbers not already part of a range
+    for m in re.finditer(r"(?<![A-Za-z0-9.])\$?(\d[\d,]*(?:\.\d+)?)\s*([kK]?)(?![%xXmMbB])", cleaned):
         if any(s[0] <= m.start() and m.end() <= s[1] for s in used):
             continue
-        val = float(m.group(1).replace(",", ""))
-        if val > 0:
-            zones.append((val, val))
+        val = _parse_num(m.group(1), m.group(2))
+        if val <= 0:
+            continue
+        if ref_price > 0 and not (ref_price * 0.25 <= val <= ref_price * 4.0):
+            continue
+        zones.append((val, val))
 
     return zones
 
@@ -212,7 +233,9 @@ def main() -> None:
             state = json.load(f)
 
     alerts: list[str] = []
+    near_digest_lines: list[str] = []
     snapshot: list[str] = []
+    prices_snapshot: list[dict] = []
 
     for item in watchlist:
         ticker = item["asset"]
@@ -222,13 +245,10 @@ def main() -> None:
             continue
 
         p_fmt = f"${price:,.4f}" if price < 1 else f"${price:,.2f}"
-        combined_text = f"{item['trigger']} {item['stop']} {item['targets']}"
-        zones = extract_zones(combined_text)
+        zones = extract_zones(item["trigger"], price)
 
         matched_desc = None
         for lo, hi in zones:
-            if hi < price * 0.25 or lo > price * 4.0:
-                continue
             if lo <= price <= hi:
                 dist_pct = 0.0
             elif price < lo:
@@ -241,21 +261,44 @@ def main() -> None:
                 state_key = f"{ticker}:{z_label}"
                 status_txt = "IN ZONE" if dist_pct == 0 else f"{dist_pct:.2f}% away"
                 matched_desc = f"{z_label} ({status_txt})"
+                line1 = f"- {item.get('label', ticker)} @ {p_fmt} | Zone: {z_label} ({status_txt})"
+                line2 = f"  Plan: {item['trigger']}"
+                near_digest_lines.append(line1 + nl + line2)
                 if time.time() - state.get(state_key, 0.0) > cooldown_hours * 3600.0:
-                    line1 = f"- {item.get('label', ticker)} @ {p_fmt} | Zone: {z_label} ({status_txt})"
-                    line2 = f"  Plan: {item['trigger']}"
                     alerts.append(line1 + nl + line2)
                     state[state_key] = time.time()
 
         tag = f" [Near {matched_desc}]" if matched_desc else ""
         snapshot.append(f"- {ticker}: {p_fmt}{tag}")
+        prices_snapshot.append({
+            "asset": ticker,
+            "label": item.get("label", ticker),
+            "status": item.get("status", "Active"),
+            "price": price,
+            "near": matched_desc,
+        })
 
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, indent=2)
 
+    with open(PRICES_FILE, "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "updated_utc": now_str,
+                "proximity_pct": proximity_pct,
+                "assets": prices_snapshot,
+            },
+            f,
+            indent=2,
+        )
+
     if mode == "digest":
         header = f"MHC Watchlist Digest ({now_str})"
-        alert_section = (nl + nl + "Near / In Zones:" + nl + nl.join(alerts)) if alerts else (nl + nl + "No assets within proximity threshold.")
+        alert_section = (
+            (nl + nl + "Near / In Zones:" + nl + nl.join(near_digest_lines))
+            if near_digest_lines
+            else (nl + nl + "No assets within proximity threshold.")
+        )
         snap_section = nl + nl + "Prices:" + nl + nl.join(snapshot)
         send_telegram(header + alert_section + snap_section)
     else:
