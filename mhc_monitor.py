@@ -39,10 +39,20 @@ FALLBACK_SETUPS = [
 
 
 def send_telegram(text: str) -> bool:
-    token = re.sub(r"\s+", "", os.getenv("TELEGRAM_BOT_TOKEN", ""))
-    chat_id = re.sub(r"\s+", "", os.getenv("TELEGRAM_CHAT_ID", DEFAULT_CHAT_ID))
+    raw_token = os.getenv("TELEGRAM_BOT_TOKEN", "")
+    token = re.sub(r"[^A-Za-z0-9:_-]", "", raw_token)
+    chat_id = re.sub(r"[^0-9-]", "", os.getenv("TELEGRAM_CHAT_ID", DEFAULT_CHAT_ID))
     if not token:
         print("[ERROR] TELEGRAM_BOT_TOKEN is not set.")
+        return False
+
+    # Quick token check via getMe
+    try:
+        me_url = f"https://api.telegram.org/bot{token}/getMe"
+        with urllib.request.urlopen(me_url, timeout=10) as me_resp:
+            print("[DEBUG] getMe status:", me_resp.status)
+    except urllib.error.HTTPError as exc:
+        print(f"[ERROR] getMe HTTP {exc.code}: {exc.read().decode('utf-8', errors='replace')}")
         return False
 
     url = f"https://api.telegram.org/bot{token}/sendMessage"
