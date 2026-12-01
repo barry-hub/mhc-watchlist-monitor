@@ -2,9 +2,9 @@ name: MHC Watchlist Monitor
 
 on:
   schedule:
-    - cron: '0 * * * *'      # Every hour: proximity alerts
+    - cron: '7 * * * *'      # Every hour (:07): proximity alerts
     - cron: '30 7 * * *'     # 07:30 UTC: morning digest
-    - cron: '0 20 * * *'     # 20:00 UTC: evening digest
+    - cron: '7 20 * * *'     # 20:07 UTC: evening digest
   workflow_dispatch:
 
 permissions:
@@ -24,15 +24,13 @@ jobs:
           HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
           PROXIMITY_PCT: "2.0"
           COOLDOWN_HOURS: "4.0"
-          # MODE: "digest"
-          MODE: ${{ (github.event.schedule == '30 7 * * *' || github.event.schedule == '0 20 * * *') && 'digest' || 'alert' }}
+          MODE: ${{ (github.event.schedule == '30 7 * * *' || github.event.schedule == '7 20 * * *') && 'digest' || 'alert' }}
         run: python3 mhc_monitor.py
 
-      - name: Save Alert Cooldown State
+      - name: Save Monitor State & Latest Prices
         run: |
-          if [ -f mhc_alert_state.json ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add mhc_alert_state.json
-            git diff --staged --quiet || (git commit -m "Update alert cooldown state" && git push)
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f mhc_alert_state.json ] && git add mhc_alert_state.json
+          [ -f mhc_latest_prices.json ] && git add mhc_latest_prices.json
+          git diff --staged --quiet || (git commit -m "Update alert state and latest prices" && git push)
