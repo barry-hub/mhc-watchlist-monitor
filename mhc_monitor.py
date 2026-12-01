@@ -1,24 +1,4 @@
 #!/usr/bin/env python3
-"""
-MHC Crypto & Watchlist Monitor
-------------------------------
-Uses your Telegram Chat ID (670151789) and Bot Token to send:
-  1. Proximity / trigger alerts when watched assets enter or near key zones
-  2. Scheduled morning/evening watchlist digests
-  3. Optional dead-man's-switch heartbeat (Healthchecks.io)
-
-Required environment variables:
-  TELEGRAM_BOT_TOKEN   -> Bot token from @BotFather
-  TELEGRAM_CHAT_ID     -> Your chat ID (e.g. "670151789")
-
-Optional environment variables:
-  MODE                 -> "alert" (default) or "digest"
-  PROXIMITY_PCT        -> Percentage buffer around zones (default: "2.0")
-  COOLDOWN_HOURS       -> Hours before re-alerting same zone (default: "4.0")
-  HEALTHCHECK_URL      -> Ping URL to confirm scheduled runs completed
-  SHEET_CSV_URL        -> Published Google Sheet CSV URL for live watchlist rows
-"""
-
 import csv
 import io
 import json
@@ -31,7 +11,6 @@ from datetime import datetime, timezone
 DEFAULT_CHAT_ID = "670151789"
 STATE_FILE = "mhc_alert_state.json"
 
-# Explicit overrides for non-Hyperliquid assets (commodities, equities, indices)
 YAHOO_MAP = {
     "GOLD": "GC=F",
     "XAUUSD": "GC=F",
@@ -108,7 +87,7 @@ def load_watchlist() -> list[dict]:
                 break
 
         if header_idx is None:
-            print("[WARN] Could not find 'Asset' header row in CSV; using fallback setups.")
+            print("[WARN] Could not find Asset header row in CSV; using fallback setups.")
             return FALLBACK_SETUPS
 
         headers = [h.strip() for h in raw_rows[header_idx]]
@@ -187,15 +166,12 @@ def fetch_yahoo_price(symbol: str) -> float | None:
 
 
 def resolve_price(ticker: str, hl_mids: dict[str, float]) -> float | None:
-    # 1. Check Yahoo Finance override map first (commodities/equities/indices)
     if ticker in YAHOO_MAP:
         return fetch_yahoo_price(YAHOO_MAP[ticker])
-    # 2. Default to Hyperliquid live mid-price for any crypto ticker (direct or k-prefixed)
     if ticker in hl_mids:
         return hl_mids[ticker]
     if f"K{ticker}" in hl_mids:
         return hl_mids[f"K{ticker}"] / 1000.0
-    # 3. Fallback to Yahoo Finance if ticker isn't on Hyperliquid
     return fetch_yahoo_price(ticker)
 
 
@@ -210,6 +186,7 @@ def main() -> None:
     proximity_pct = float(os.getenv("PROXIMITY_PCT", "2.0"))
     cooldown_hours = float(os.getenv("COOLDOWN_HOURS", "4.0"))
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    nl = chr(10)
 
     hl_mids = fetch_hyperliquid_mids()
     watchlist = load_watchlist()
@@ -247,42 +224,28 @@ def main() -> None:
             if dist_pct <= proximity_pct:
                 z_label = f"{lo:g}-{hi:g}" if lo != hi else f"{lo:g}"
                 state_key = f"{ticker}:{z_label}"
-                matched_desc = f"{z_label} ({'IN ZONE' if dist_pct == 0 else f'{dist_pct:.2f}% away'})"
+                status_txt = "IN ZONE" if dist_pct == 0 else f"{dist_pct:.2f}% away"
+                matched_desc = f"{z_label} ({status_txt})"
                 if time.time() - state.get(state_key, 0.0) > cooldown_hours * 3600.0:
-                    alerts.append(
-                        f"- {item.get('label', ticker)} @ {p_fmt} | Zone: {z_label} ({'IN ZONE' if dist_pct == 0 else f'{dist_pct:.2f}% away'})
-"
-                        f"  Plan: {item['trigger']}"
-                    )
+                    line1 = f"- {item.get('label', ticker)} @ {p_fmt} | Zone: {z_label} ({status_txt})"
+                    line2 = f"  Plan: {item['trigger']}"
+                    alerts.append(line1 + nl + line2)
                     state[state_key] = time.time()
 
-        snapshot.append(f"- {ticker}: {p_fmt}" + (f" [Near {matched_desc}]" if matched_desc else ""))
+        tag = f" [Near {matched_desc}]" if matched_desc else ""
+        snapshot.append(f"- {ticker}: {p_fmt}{tag}")
 
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, indent=2)
 
     if mode == "digest":
         header = f"MHC Watchlist Digest ({now_str})"
-        alert_section = "
-
-Near / In Zones:
-" + "
-".join(alerts) if alerts else "
-
-No assets within proximity threshold."
-        snap_section = "
-
-Prices:
-" + "
-".join(snapshot)
+        alert_section = (nl + nl + "Near / In Zones:" + nl + nl.join(alerts)) if alerts else (nl + nl + "No assets within proximity threshold.")
+        snap_section = nl + nl + "Prices:" + nl + nl.join(snapshot)
         send_telegram(header + alert_section + snap_section)
     else:
         if alerts:
-            send_telegram(f"MHC Zone Alert ({now_str})
-
-" + "
-
-".join(alerts))
+            send_telegram(f"MHC Zone Alert ({now_str})" + nl + nl + (nl + nl).join(alerts))
         else:
             print(f"[{now_str}] Checked {len(snapshot)} assets; no zones within {proximity_pct}%.")
 
