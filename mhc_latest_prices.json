@@ -1,174 +1,188 @@
 {
-  "updated_utc": "2026-12-01 19:55 UTC",
+  "updated_utc": "2026-12-02 11:06 UTC",
   "proximity_pct": 2.0,
   "assets": [
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "Watching / Active",
-      "price": 60672.5,
+      "price": 59721.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "Watching",
-      "price": 60672.5,
-      "near": null
+      "price": 59721.5,
+      "near": "59500 (0.37% away)"
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "Watching",
-      "price": 60672.5,
+      "price": 59721.5,
       "near": null
     },
     {
       "asset": "ETH",
       "label": "ETH",
       "status": "Watching",
-      "price": 1690.35,
+      "price": 1669.85,
       "near": null
     },
     {
       "asset": "JUP",
       "label": "JUP",
       "status": "Watching (Surf Trailed BE)",
-      "price": 0.249125,
-      "near": "0.24-0.27 (IN ZONE)"
+      "price": 0.240965,
+      "near": "0.24 (0.40% away)"
     },
     {
       "asset": "XPL",
       "label": "XPL (Plasma)",
       "status": "Partials Taken / Active",
-      "price": 0.047775,
-      "near": "0.04826 (1.02% away)"
+      "price": 0.046352,
+      "near": null
     },
     {
       "asset": "ZEC",
       "label": "ZEC (Zcash)",
       "status": "Watching",
-      "price": 867.165,
-      "near": null
+      "price": 801.195,
+      "near": "736-794 (0.90% away)"
     },
     {
       "asset": "VVV",
       "label": "VVV (Venice)",
       "status": "Watching",
-      "price": 25.1055,
+      "price": 24.766,
       "near": null
     },
     {
       "asset": "HYPE",
       "label": "HYPE",
-      "status": "Active / Trigger Hit",
-      "price": 68.8245,
-      "near": "69.39-69.46 (0.82% away)"
+      "status": "Partials Taken / Active (BE Stop)",
+      "price": 66.2555,
+      "near": null
     },
     {
       "asset": "NVDA",
       "label": "NVDA (Equity)",
-      "status": "Active / Watching",
-      "price": 157.655,
+      "status": "Active / Holding",
+      "price": 156.67,
       "near": null
     },
     {
       "asset": "INTC",
       "label": "INTC (Equity)",
       "status": "Watching",
-      "price": 62.785,
+      "price": 62.54,
       "near": null
     },
     {
       "asset": "ANT",
       "label": "ANT (Anthropic)",
       "status": "Watching",
-      "price": 112.935,
+      "price": 110.76,
       "near": null
     },
     {
       "asset": "GOLD",
       "label": "GOLD (XAU)",
       "status": "Watching / Accumulating",
-      "price": 3637.9,
+      "price": 3656.6,
       "near": null
     },
     {
       "asset": "SECZ",
       "label": "SECZ (Securitize)",
       "status": "Active / Holding",
-      "price": 7.19,
+      "price": 6.83,
       "near": null
     },
     {
       "asset": "DRV",
       "label": "DRV (Derive)",
       "status": "Watching",
-      "price": 19.4,
+      "price": 19.195,
       "near": null
     },
     {
       "asset": "XAUUSD",
       "label": "XAUUSD (Gold)",
       "status": "Watching / Trigger Pending",
-      "price": 3637.9,
-      "near": "3629 (0.24% away)"
+      "price": 3656.6,
+      "near": "3629 (0.75% away)"
     },
     {
       "asset": "GOOGL",
       "label": "GOOGL",
       "status": "Active / Holding",
-      "price": 300.06,
+      "price": 299.975,
       "near": null
     },
     {
       "asset": "WIF",
       "label": "WIF",
-      "status": "Active / Watching",
-      "price": 0.13947,
-      "near": null
+      "status": "Stopped Out / Watching",
+      "price": 0.13651,
+      "near": "0.1338-0.1342 (1.69% away)"
     },
     {
       "asset": "S&P",
       "label": "S&P 500 / ES",
       "status": "Watching / Active",
-      "price": 7409.13,
+      "price": 7404.2,
       "near": null
     },
     {
       "asset": "WIF",
       "label": "WIF",
-      "status": "Active / Watching",
-      "price": 0.13947,
+      "status": "Stopped Out / Watching",
+      "price": 0.13651,
       "near": null
     },
     {
       "asset": "GOOG",
       "label": "GOOG",
-      "status": "Watching / Active",
-      "price": 296.435,
+      "status": "Active / Holding",
+      "price": 296.6,
       "near": null
     },
     {
       "asset": "WLFI",
       "label": "WLFI",
       "status": "Active / Holding",
-      "price": 0.014409,
+      "price": 0.013372,
       "near": null
     },
     {
       "asset": "XTEN",
       "label": "XTEN (Extended)",
       "status": "Watching",
-      "price": 0.140405,
+      "price": 0.1269,
       "near": null
     },
     {
       "asset": "NQ",
       "label": "NQ (Nasdaq-100 Futures)",
       "status": "Watching / Key Level Test",
-      "price": 27556.0,
-      "near": "27150 (1.47% away)"
+      "price": 27286.0,
+      "near": "27150 (0.50% away)"
+    },
+    {
+      "asset": "NEAR",
+      "label": "NEAR",
+      "status": "Watching",
+      "price": 3.0671,
+      "near": null
+    },
+    {
+      "asset": "USELESS",
+      "label": "USELESS",
+      "status": "Watching",
+      "price": 0.090986,
+      "near": null
     }
   ]
 }
