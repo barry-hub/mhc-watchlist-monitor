@@ -1,69 +1,69 @@
 {
-  "updated_utc": "2026-12-05 00:00 UTC",
+  "updated_utc": "2026-12-05 01:00 UTC",
   "proximity_pct": 2.0,
   "assets": [
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "Watching / Active",
-      "price": 45594.5,
+      "price": 44056.0,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "Active / In Play",
-      "price": 45594.5,
+      "price": 44056.0,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "Watching",
-      "price": 45594.5,
+      "price": 44056.0,
       "near": null
     },
     {
       "asset": "ETH",
       "label": "ETH",
       "status": "Watching",
-      "price": 1415.9,
+      "price": 1394.55,
       "near": null
     },
     {
       "asset": "JUP",
       "label": "JUP",
       "status": "Watching (Surf Trailed BE)",
-      "price": 0.194165,
+      "price": 0.186895,
       "near": null
     },
     {
       "asset": "XPL",
       "label": "XPL (Plasma)",
       "status": "Partials Taken / Active",
-      "price": 0.029992,
+      "price": 0.026559,
       "near": null
     },
     {
       "asset": "ZEC",
       "label": "ZEC (Zcash)",
       "status": "Watching / Active Range",
-      "price": 921.1,
+      "price": 886.605,
       "near": null
     },
     {
       "asset": "VVV",
       "label": "VVV (Venice)",
       "status": "Watching",
-      "price": 21.741,
+      "price": 21.2875,
       "near": null
     },
     {
       "asset": "HYPE",
       "label": "HYPE",
       "status": "Closed (+119.79 USDT) / Paradise Active",
-      "price": 61.974,
-      "near": "62.5-64 (0.85% away)"
+      "price": 59.3245,
+      "near": null
     },
     {
       "asset": "NVDA",
@@ -125,7 +125,7 @@
       "asset": "WIF",
       "label": "WIF",
       "status": "Stopped Out / Watching",
-      "price": 0.11511,
+      "price": 0.110795,
       "near": null
     },
     {
@@ -139,7 +139,7 @@
       "asset": "WIF",
       "label": "WIF",
       "status": "Stopped Out / Watching",
-      "price": 0.11511,
+      "price": 0.110795,
       "near": null
     },
     {
@@ -153,14 +153,14 @@
       "asset": "WLFI",
       "label": "WLFI",
       "status": "Closed (-31.50 USDT) / Paradise Stopped",
-      "price": 0.008444,
+      "price": 0.007853,
       "near": null
     },
     {
       "asset": "XTEN",
       "label": "XTEN (Extended)",
       "status": "Watching",
-      "price": 0.116715,
+      "price": 0.108375,
       "near": null
     },
     {
@@ -174,56 +174,56 @@
       "asset": "NEAR",
       "label": "NEAR",
       "status": "Closed (+22.53 USDT) / Surf Running",
-      "price": 2.95015,
+      "price": 2.75385,
       "near": null
     },
     {
       "asset": "USELESS",
       "label": "USELESS",
       "status": "Watching",
-      "price": 0.068526,
+      "price": 0.065067,
       "near": null
     },
     {
       "asset": "TRX",
       "label": "TRX",
       "status": "Watching",
-      "price": 0.26593,
+      "price": 0.265345,
       "near": null
     },
     {
       "asset": "ARB",
       "label": "ARB",
       "status": "Watching / Trigger Pending",
-      "price": 0.10344,
+      "price": 0.09812,
       "near": null
     },
     {
       "asset": "SOL",
       "label": "SOL",
       "status": "Watching",
-      "price": 57.525,
+      "price": 56.1755,
       "near": null
     },
     {
       "asset": "BONK",
       "label": "BONK",
       "status": "Watching / Conditional",
-      "price": 1.704e-06,
+      "price": 1.676e-06,
       "near": null
     },
     {
       "asset": "PENGU",
       "label": "PENGU",
       "status": "Watching",
-      "price": 0.003398,
+      "price": 0.003251,
       "near": null
     },
     {
       "asset": "ADA",
       "label": "ADA",
       "status": "Watching (Low Size)",
-      "price": 0.121385,
+      "price": 0.117165,
       "near": null
     }
   ]
