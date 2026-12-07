@@ -1,263 +1,242 @@
 {
-  "updated_utc": "2026-12-07 13:00 UTC",
+  "updated_utc": "2026-12-07 14:00 UTC",
   "proximity_pct": 2.0,
   "assets": [
     {
       "asset": "BTC",
       "label": "BTC",
-      "status": "Active Accumulation / Tactical Longs",
-      "price": 46840.5,
+      "status": "ACTIVE",
+      "price": 46630.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
-      "status": "TP1 Banked (+87.26 USDT) / Watching H4 Flip",
-      "price": 46840.5,
-      "near": "46149.6 (1.48% away)"
+      "status": "WATCHING",
+      "price": 46630.5,
+      "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
-      "status": "Watching / Level Set (52K-53K)",
-      "price": 46840.5,
+      "status": "WATCHING",
+      "price": 46630.5,
+      "near": null
+    },
+    {
+      "asset": "BTC",
+      "label": "BTC",
+      "status": "WATCHING",
+      "price": 46630.5,
       "near": "40000-53000 (IN ZONE)"
     },
     {
       "asset": "ETH",
       "label": "ETH",
-      "status": "Watching",
-      "price": 1463.75,
+      "status": "WATCHING",
+      "price": 1455.95,
       "near": null
     },
     {
       "asset": "JUP",
       "label": "JUP",
-      "status": "Watching (Surf Trailed BE)",
-      "price": 0.207785,
+      "status": "WATCHING",
+      "price": 0.206145,
       "near": null
     },
     {
       "asset": "XPL",
       "label": "XPL (Plasma)",
-      "status": "Partials Taken / Active",
-      "price": 0.022986,
+      "status": "ACTIVE",
+      "price": 0.023397,
       "near": null
     },
     {
       "asset": "ZEC",
       "label": "ZEC (Zcash)",
-      "status": "Active Accumulation / Core Barbell",
-      "price": 795.515,
-      "near": "790-800 (IN ZONE)"
+      "status": "ACTIVE",
+      "price": 779.91,
+      "near": "790-800 (1.29% away)"
     },
     {
       "asset": "VVV",
       "label": "VVV (Venice)",
-      "status": "Watching",
-      "price": 23.8275,
+      "status": "WATCHING",
+      "price": 23.2875,
       "near": null
     },
     {
       "asset": "HYPE",
       "label": "HYPE",
-      "status": "Closed Short (+119.79 USDT) / Dip Watch ($45-$55)",
-      "price": 59.3925,
+      "status": "WATCHING",
+      "price": 58.6605,
       "near": null
     },
     {
       "asset": "NVDA",
       "label": "NVDA (Equity)",
-      "status": "Active / Holding",
+      "status": "ACTIVE",
       "price": 138.81,
       "near": "140 (0.86% away)"
     },
     {
       "asset": "INTC",
       "label": "INTC (Equity)",
-      "status": "Watching ($40 Consolidation)",
+      "status": "WATCHING",
       "price": 58.51,
       "near": null
     },
     {
       "asset": "ANT",
       "label": "ANT (Anthropic)",
-      "status": "Watching",
+      "status": "WATCHING",
       "price": 126.0,
       "near": null
     },
     {
       "asset": "GOLD",
       "label": "GOLD (XAU)",
-      "status": "Active Accumulation / Core Barbell",
-      "price": 3783.0,
+      "status": "ACTIVE",
+      "price": 3784.9,
       "near": null
     },
     {
       "asset": "SECZ",
       "label": "SECZ (Securitize)",
-      "status": "Active / Holding (Dec 28 Unlock Watch)",
+      "status": "ACTIVE",
       "price": 5.69,
       "near": null
     },
     {
       "asset": "DRV",
       "label": "DRV (Derive)",
-      "status": "Watching",
+      "status": "WATCHING",
       "price": 18.22,
       "near": null
     },
     {
       "asset": "XAUUSD",
       "label": "XAUUSD (Gold)",
-      "status": "Watching / Trigger Pending",
-      "price": 3783.0,
+      "status": "WATCHING",
+      "price": 3784.9,
       "near": null
     },
     {
       "asset": "GOOGL",
       "label": "GOOGL",
-      "status": "Active / Holding",
+      "status": "ACTIVE",
       "price": 285.39,
-      "near": null
-    },
-    {
-      "asset": "WIF",
-      "label": "WIF",
-      "status": "Stopped Out / Watching",
-      "price": 0.12402,
       "near": null
     },
     {
       "asset": "S&P",
       "label": "S&P 500 / ES",
-      "status": "Watching / Active",
+      "status": "ACTIVE",
       "price": 7297.07,
-      "near": null
-    },
-    {
-      "asset": "WIF",
-      "label": "WIF",
-      "status": "Stopped Out / Watching",
-      "price": 0.12402,
       "near": null
     },
     {
       "asset": "GOOG",
       "label": "GOOG",
-      "status": "Partials Taken / Holding",
+      "status": "ACTIVE",
       "price": 281.75,
-      "near": null
-    },
-    {
-      "asset": "WLFI",
-      "label": "WLFI",
-      "status": "Closed (-31.50 USDT) / Paradise Stopped",
-      "price": 0.007282,
       "near": null
     },
     {
       "asset": "XTEN",
       "label": "XTEN (Extended)",
-      "status": "Watching",
-      "price": 0.11388,
+      "status": "WATCHING",
+      "price": 0.11281,
       "near": null
     },
     {
       "asset": "NQ",
       "label": "NQ (Nasdaq-100 Futures)",
-      "status": "Watching / Key Level Test",
-      "price": 26656.5,
-      "near": "26870 (0.80% away)"
-    },
-    {
-      "asset": "NEAR",
-      "label": "NEAR",
-      "status": "Closed (+22.53 USDT) / Surf Running",
-      "price": 2.76735,
-      "near": null
+      "status": "WATCHING",
+      "price": 26602.5,
+      "near": "26870 (1.01% away)"
     },
     {
       "asset": "USELESS",
       "label": "USELESS",
-      "status": "Watching",
-      "price": 0.076774,
+      "status": "WATCHING",
+      "price": 0.076481,
       "near": null
     },
     {
       "asset": "TRX",
       "label": "TRX",
-      "status": "Watching",
-      "price": 0.265675,
+      "status": "WATCHING",
+      "price": 0.265435,
       "near": null
     },
     {
       "asset": "ARB",
       "label": "ARB",
-      "status": "Watching / Trigger Pending",
-      "price": 0.10484,
+      "status": "WATCHING",
+      "price": 0.10496,
       "near": null
     },
     {
       "asset": "SOL",
       "label": "SOL",
-      "status": "Watching",
-      "price": 61.4825,
+      "status": "WATCHING",
+      "price": 60.9485,
       "near": null
     },
     {
       "asset": "BONK",
       "label": "BONK",
-      "status": "Watching / Conditional",
-      "price": 1.931e-06,
+      "status": "WATCHING",
+      "price": 1.9200000000000003e-06,
       "near": null
     },
     {
       "asset": "PENGU",
       "label": "PENGU",
-      "status": "Watching",
-      "price": 0.003439,
+      "status": "WATCHING",
+      "price": 0.00343,
       "near": null
     },
     {
       "asset": "ADA",
       "label": "ADA",
-      "status": "Watching (Low Size)",
-      "price": 0.129725,
+      "status": "WATCHING",
+      "price": 0.129495,
       "near": null
     },
     {
       "asset": "HOOD",
       "label": "HOOD",
-      "status": "Watching ($40-$50 Zone)",
+      "status": "WATCHING",
       "price": 69.06,
       "near": null
     },
     {
       "asset": "NBIS",
       "label": "NBIS (Nebius)",
-      "status": "Watching ($90s Dip)",
+      "status": "WATCHING",
       "price": 101.65,
       "near": null
     },
     {
       "asset": "ALGO",
       "label": "ALGO",
-      "status": "Watching / Alert Set ($0.146)",
-      "price": 0.11263,
+      "status": "WATCHING",
+      "price": 0.113325,
       "near": null
     },
     {
       "asset": "STRK",
       "label": "STRK",
-      "status": "Watching (Do Not Early Short)",
-      "price": 0.05299,
+      "status": "WATCHING",
+      "price": 0.05237,
       "near": null
     },
     {
       "asset": "AI",
       "label": "AI Infra (MU / SpaceX)",
-      "status": "Watching / Thematic Playbook",
+      "status": "WATCHING",
       "price": 0.12555,
       "near": null
     }
