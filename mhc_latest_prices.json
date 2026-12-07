@@ -1,68 +1,68 @@
 {
-  "updated_utc": "2026-12-07 11:00 UTC",
+  "updated_utc": "2026-12-07 11:25 UTC",
   "proximity_pct": 2.0,
   "assets": [
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "Active Accumulation / Tactical Longs",
-      "price": 47530.5,
+      "price": 47689.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "TP1 Banked (+87.26 USDT) / Watching H4 Flip",
-      "price": 47530.5,
-      "near": "48200 (1.41% away)"
+      "price": 47689.5,
+      "near": "48200 (1.07% away)"
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "Watching / Level Set (52K-53K)",
-      "price": 47530.5,
+      "price": 47689.5,
       "near": "40000-53000 (IN ZONE)"
     },
     {
       "asset": "ETH",
       "label": "ETH",
       "status": "Watching",
-      "price": 1480.65,
+      "price": 1482.35,
       "near": null
     },
     {
       "asset": "JUP",
       "label": "JUP",
       "status": "Watching (Surf Trailed BE)",
-      "price": 0.212315,
+      "price": 0.21365,
       "near": null
     },
     {
       "asset": "XPL",
       "label": "XPL (Plasma)",
       "status": "Partials Taken / Active",
-      "price": 0.023237,
+      "price": 0.023406,
       "near": null
     },
     {
       "asset": "ZEC",
       "label": "ZEC (Zcash)",
       "status": "Active Accumulation / Core Barbell",
-      "price": 807.58,
-      "near": "790-800 (0.94% away)"
+      "price": 806.865,
+      "near": "790-800 (0.85% away)"
     },
     {
       "asset": "VVV",
       "label": "VVV (Venice)",
       "status": "Watching",
-      "price": 24.648,
+      "price": 24.22,
       "near": null
     },
     {
       "asset": "HYPE",
       "label": "HYPE",
       "status": "Closed Short (+119.79 USDT) / Dip Watch ($45-$55)",
-      "price": 61.0515,
+      "price": 61.3635,
       "near": null
     },
     {
@@ -90,7 +90,7 @@
       "asset": "GOLD",
       "label": "GOLD (XAU)",
       "status": "Active Accumulation / Core Barbell",
-      "price": 3793.1,
+      "price": 3793.8,
       "near": null
     },
     {
@@ -111,7 +111,7 @@
       "asset": "XAUUSD",
       "label": "XAUUSD (Gold)",
       "status": "Watching / Trigger Pending",
-      "price": 3792.8,
+      "price": 3793.8,
       "near": null
     },
     {
@@ -125,7 +125,7 @@
       "asset": "WIF",
       "label": "WIF",
       "status": "Stopped Out / Watching",
-      "price": 0.12498,
+      "price": 0.125265,
       "near": null
     },
     {
@@ -139,7 +139,7 @@
       "asset": "WIF",
       "label": "WIF",
       "status": "Stopped Out / Watching",
-      "price": 0.12498,
+      "price": 0.125265,
       "near": null
     },
     {
@@ -153,77 +153,77 @@
       "asset": "WLFI",
       "label": "WLFI",
       "status": "Closed (-31.50 USDT) / Paradise Stopped",
-      "price": 0.007338,
+      "price": 0.00736,
       "near": null
     },
     {
       "asset": "XTEN",
       "label": "XTEN (Extended)",
       "status": "Watching",
-      "price": 0.103205,
+      "price": 0.103345,
       "near": null
     },
     {
       "asset": "NQ",
       "label": "NQ (Nasdaq-100 Futures)",
       "status": "Watching / Key Level Test",
-      "price": 26805.75,
-      "near": "26870 (0.24% away)"
+      "price": 26795.25,
+      "near": "26870 (0.28% away)"
     },
     {
       "asset": "NEAR",
       "label": "NEAR",
       "status": "Closed (+22.53 USDT) / Surf Running",
-      "price": 2.8083,
+      "price": 2.8211,
       "near": null
     },
     {
       "asset": "USELESS",
       "label": "USELESS",
       "status": "Watching",
-      "price": 0.077237,
+      "price": 0.077422,
       "near": null
     },
     {
       "asset": "TRX",
       "label": "TRX",
       "status": "Watching",
-      "price": 0.266085,
+      "price": 0.266225,
       "near": null
     },
     {
       "asset": "ARB",
       "label": "ARB",
       "status": "Watching / Trigger Pending",
-      "price": 0.10681,
+      "price": 0.10715,
       "near": null
     },
     {
       "asset": "SOL",
       "label": "SOL",
       "status": "Watching",
-      "price": 62.0485,
+      "price": 62.0555,
       "near": null
     },
     {
       "asset": "BONK",
       "label": "BONK",
       "status": "Watching / Conditional",
-      "price": 1.952e-06,
+      "price": 1.951e-06,
       "near": null
     },
     {
       "asset": "PENGU",
       "label": "PENGU",
       "status": "Watching",
-      "price": 0.003511,
+      "price": 0.003524,
       "near": null
     },
     {
       "asset": "ADA",
       "label": "ADA",
       "status": "Watching (Low Size)",
-      "price": 0.13096,
+      "price": 0.1309,
       "near": null
     },
     {
@@ -244,14 +244,14 @@
       "asset": "ALGO",
       "label": "ALGO",
       "status": "Watching / Alert Set ($0.146)",
-      "price": 0.117415,
+      "price": 0.11854,
       "near": null
     },
     {
       "asset": "STRK",
       "label": "STRK",
       "status": "Watching (Do Not Early Short)",
-      "price": 0.0563,
+      "price": 0.05465,
       "near": null
     },
     {
