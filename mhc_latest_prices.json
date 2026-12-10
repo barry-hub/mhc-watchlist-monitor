@@ -1,110 +1,110 @@
 {
-  "updated_utc": "2026-12-10 17:58 UTC",
+  "updated_utc": "2026-12-10 18:00 UTC",
   "proximity_pct": 2.0,
   "assets": [
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "ACTIVE",
-      "price": 47548.5,
+      "price": 47469.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "WATCHING",
-      "price": 47548.5,
+      "price": 47469.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "WATCHING",
-      "price": 47548.5,
+      "price": 47469.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "WATCHING",
-      "price": 47548.5,
-      "near": "47650 (0.21% away)"
+      "price": 47469.5,
+      "near": "47650 (0.38% away)"
     },
     {
       "asset": "ETH",
       "label": "ETH",
       "status": "WATCHING",
-      "price": 1470.25,
+      "price": 1467.55,
       "near": null
     },
     {
       "asset": "JUP",
       "label": "JUP",
       "status": "WATCHING",
-      "price": 0.198135,
+      "price": 0.19772,
       "near": null
     },
     {
       "asset": "XPL",
       "label": "XPL (Plasma)",
       "status": "ACTIVE",
-      "price": 0.023975,
+      "price": 0.024,
       "near": null
     },
     {
       "asset": "ZEC",
       "label": "ZEC (Zcash)",
       "status": "ACTIVE",
-      "price": 754.255,
+      "price": 753.385,
       "near": "700-800 (IN ZONE)"
     },
     {
       "asset": "VVV",
       "label": "VVV (Venice)",
       "status": "WATCHING",
-      "price": 24.4855,
+      "price": 24.4095,
       "near": null
     },
     {
       "asset": "HYPE",
       "label": "HYPE",
       "status": "WATCHING",
-      "price": 61.5455,
+      "price": 61.3855,
       "near": null
     },
     {
       "asset": "NVDA",
       "label": "NVDA (Equity)",
       "status": "ACTIVE",
-      "price": 126.405,
-      "near": "125 (1.11% away)"
+      "price": 126.13,
+      "near": "125 (0.90% away)"
     },
     {
       "asset": "INTC",
       "label": "INTC (Equity)",
       "status": "WATCHING",
-      "price": 54.325,
+      "price": 54.23,
       "near": null
     },
     {
       "asset": "ANT",
       "label": "ANT (Anthropic)",
       "status": "WATCHING",
-      "price": 119.66,
+      "price": 119.365,
       "near": null
     },
     {
       "asset": "GOLD",
       "label": "GOLD (XAU)",
       "status": "ACTIVE",
-      "price": 3748.3,
+      "price": 3744.1,
       "near": null
     },
     {
       "asset": "SECZ",
       "label": "SECZ",
       "status": "ACTIVE",
-      "price": 5.479,
+      "price": 5.47,
       "near": null
     },
     {
@@ -118,63 +118,63 @@
       "asset": "XAUUSD",
       "label": "XAUUSD (Gold)",
       "status": "WATCHING",
-      "price": 3748.3,
+      "price": 3744.1,
       "near": null
     },
     {
       "asset": "GOOGL",
       "label": "GOOGL",
       "status": "ACTIVE",
-      "price": 272.778,
-      "near": "275.9 (1.14% away)"
+      "price": 272.595,
+      "near": "275.9 (1.21% away)"
     },
     {
       "asset": "S&P",
       "label": "S&P 500 / ES",
       "status": "ACTIVE",
-      "price": 7088.22,
+      "price": 7082.03,
       "near": null
     },
     {
       "asset": "GOOG",
       "label": "GOOG",
       "status": "ACTIVE",
-      "price": 269.105,
+      "price": 268.91,
       "near": null
     },
     {
       "asset": "XTEN",
       "label": "XTEN (Extended)",
       "status": "WATCHING",
-      "price": 0.160275,
+      "price": 0.16055,
       "near": null
     },
     {
       "asset": "NQ",
       "label": "NQ (Nasdaq-100 Futures)",
       "status": "WATCHING",
-      "price": 26236.5,
+      "price": 26236.25,
       "near": null
     },
     {
       "asset": "USELESS",
       "label": "USELESS",
       "status": "WATCHING",
-      "price": 0.079824,
+      "price": 0.079533,
       "near": null
     },
     {
       "asset": "TRX",
       "label": "TRX",
       "status": "WATCHING",
-      "price": 0.26945,
+      "price": 0.269435,
       "near": null
     },
     {
       "asset": "ARB",
       "label": "ARB",
       "status": "WATCHING",
-      "price": 0.09996,
+      "price": 0.09953,
       "near": null
     },
     {
@@ -188,49 +188,49 @@
       "asset": "BONK",
       "label": "BONK",
       "status": "WATCHING",
-      "price": 1.872e-06,
+      "price": 1.865e-06,
       "near": null
     },
     {
       "asset": "PENGU",
       "label": "PENGU",
       "status": "WATCHING",
-      "price": 0.003305,
+      "price": 0.0033,
       "near": null
     },
     {
       "asset": "ADA",
       "label": "ADA",
       "status": "WATCHING",
-      "price": 0.128075,
+      "price": 0.127875,
       "near": null
     },
     {
       "asset": "HOOD",
       "label": "HOOD",
       "status": "WATCHING",
-      "price": 70.255,
+      "price": 70.15,
       "near": null
     },
     {
       "asset": "NBIS",
       "label": "NBIS (Nebius)",
       "status": "WATCHING",
-      "price": 91.99,
-      "near": "90-98 (IN ZONE)"
+      "price": 91.715,
+      "near": "90 (1.87% away)"
     },
     {
       "asset": "ALGO",
       "label": "ALGO",
       "status": "WATCHING",
-      "price": 0.095902,
+      "price": 0.095122,
       "near": null
     },
     {
       "asset": "STRK",
       "label": "STRK",
       "status": "WATCHING",
-      "price": 0.04574,
+      "price": 0.0455,
       "near": null
     },
     {
@@ -244,14 +244,14 @@
       "asset": "SPY",
       "label": "SPY (S&P 500 ETF)",
       "status": "WATCHING",
-      "price": 707.71,
-      "near": "715-720 (1.03% away)"
+      "price": 707.115,
+      "near": "715-720 (1.12% away)"
     },
     {
       "asset": "BUG",
       "label": "BUG & IBB (Cybersecurity & Biotech ETFs)",
       "status": "ACTIVE",
-      "price": 54.65,
+      "price": 54.653,
       "near": null
     },
     {
@@ -265,43 +265,43 @@
       "asset": "ENA",
       "label": "ENA (ENAUSDT.P)",
       "status": "WATCHING",
-      "price": 0.097732,
-      "near": "0.0985 (0.79% away)"
+      "price": 0.097511,
+      "near": "0.0985 (1.01% away)"
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "ACTIVE",
-      "price": 47548.5,
+      "price": 47469.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "ACTIVE",
-      "price": 47548.5,
+      "price": 47469.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "WATCHING",
-      "price": 47548.5,
+      "price": 47469.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "WATCHING",
-      "price": 47548.5,
+      "price": 47469.5,
       "near": null
     },
     {
       "asset": "DOT",
       "label": "DOT (DOTUSDT.P)",
       "status": "ACTIVE",
-      "price": 0.53751,
-      "near": "0.5392 (0.31% away)"
+      "price": 0.53676,
+      "near": "0.5392 (0.45% away)"
     }
   ]
 }
