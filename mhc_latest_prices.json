@@ -1,229 +1,229 @@
 {
-  "updated_utc": "2026-12-11 14:00 UTC",
+  "updated_utc": "2026-12-11 15:00 UTC",
   "proximity_pct": 2.0,
   "assets": [
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "ACTIVE",
-      "price": 46506.5,
+      "price": 45660.5,
+      "near": "45500 (0.35% away)"
+    },
+    {
+      "asset": "BTC",
+      "label": "BTC",
+      "status": "WATCHING",
+      "price": 45660.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "WATCHING",
-      "price": 46506.5,
+      "price": 45660.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "WATCHING",
-      "price": 46506.5,
-      "near": null
-    },
-    {
-      "asset": "BTC",
-      "label": "BTC",
-      "status": "WATCHING",
-      "price": 46506.5,
+      "price": 45660.5,
       "near": "40000-53000 (IN ZONE)"
     },
     {
       "asset": "ETH",
       "label": "ETH",
       "status": "WATCHING",
-      "price": 1441.25,
+      "price": 1411.65,
       "near": null
     },
     {
       "asset": "JUP",
       "label": "JUP",
       "status": "WATCHING",
-      "price": 0.189715,
+      "price": 0.186145,
       "near": null
     },
     {
       "asset": "XPL",
       "label": "XPL (Plasma)",
       "status": "ACTIVE",
-      "price": 0.022973,
+      "price": 0.022552,
       "near": null
     },
     {
       "asset": "ZEC",
       "label": "ZEC (Zcash)",
       "status": "ACTIVE",
-      "price": 712.085,
-      "near": "700-800 (IN ZONE)"
+      "price": 690.37,
+      "near": "680 (1.50% away)"
     },
     {
       "asset": "VVV",
       "label": "VVV (Venice)",
       "status": "WATCHING",
-      "price": 22.006,
+      "price": 21.524,
       "near": null
     },
     {
       "asset": "HYPE",
       "label": "HYPE",
       "status": "WATCHING",
-      "price": 58.5335,
+      "price": 57.6505,
       "near": null
     },
     {
       "asset": "NVDA",
       "label": "NVDA (Equity)",
       "status": "ACTIVE",
-      "price": 125.57,
-      "near": "125 (0.45% away)"
+      "price": 124.477,
+      "near": "125 (0.42% away)"
     },
     {
       "asset": "INTC",
       "label": "INTC (Equity)",
       "status": "WATCHING",
-      "price": 53.28,
+      "price": 53.205,
       "near": null
     },
     {
       "asset": "ANT",
       "label": "ANT (Anthropic)",
       "status": "WATCHING",
-      "price": 116.2,
+      "price": 117.59,
       "near": null
     },
     {
       "asset": "GOLD",
       "label": "GOLD (XAU)",
       "status": "ACTIVE",
-      "price": 3747.0,
+      "price": 3728.0,
       "near": null
     },
     {
       "asset": "SECZ",
       "label": "SECZ",
       "status": "ACTIVE",
-      "price": 5.35,
+      "price": 5.02,
       "near": null
     },
     {
       "asset": "DRV",
       "label": "DRV (Derive)",
       "status": "WATCHING",
-      "price": 19.43,
+      "price": 19.11,
       "near": null
     },
     {
       "asset": "XAUUSD",
       "label": "XAUUSD (Gold)",
       "status": "WATCHING",
-      "price": 3747.0,
+      "price": 3728.1,
       "near": null
     },
     {
       "asset": "S&P",
       "label": "S&P 500 / ES",
       "status": "ACTIVE",
-      "price": 7046.57,
+      "price": 7034.21,
       "near": null
     },
     {
       "asset": "GOOG",
       "label": "GOOG",
       "status": "ACTIVE",
-      "price": 268.34,
+      "price": 259.56,
       "near": null
     },
     {
       "asset": "XTEN",
       "label": "XTEN (Extended)",
       "status": "WATCHING",
-      "price": 0.15309,
+      "price": 0.150675,
       "near": null
     },
     {
       "asset": "NQ",
       "label": "NQ (Nasdaq-100 Futures)",
       "status": "WATCHING",
-      "price": 26034.25,
+      "price": 26093.75,
       "near": null
     },
     {
       "asset": "USELESS",
       "label": "USELESS",
       "status": "WATCHING",
-      "price": 0.074211,
+      "price": 0.072744,
       "near": null
     },
     {
       "asset": "TRX",
       "label": "TRX",
       "status": "WATCHING",
-      "price": 0.26903,
+      "price": 0.267825,
       "near": null
     },
     {
       "asset": "ARB",
       "label": "ARB",
       "status": "WATCHING",
-      "price": 0.09617,
+      "price": 0.0943,
       "near": null
     },
     {
       "asset": "SOL",
       "label": "SOL",
       "status": "WATCHING",
-      "price": 56.8965,
+      "price": 55.983,
       "near": null
     },
     {
       "asset": "BONK",
       "label": "BONK",
       "status": "WATCHING",
-      "price": 1.851e-06,
+      "price": 1.819e-06,
       "near": null
     },
     {
       "asset": "PENGU",
       "label": "PENGU",
       "status": "WATCHING",
-      "price": 0.003223,
+      "price": 0.003124,
       "near": null
     },
     {
       "asset": "ADA",
       "label": "ADA",
       "status": "WATCHING",
-      "price": 0.124265,
+      "price": 0.122255,
       "near": null
     },
     {
       "asset": "HOOD",
       "label": "HOOD",
       "status": "WATCHING",
-      "price": 69.2,
+      "price": 67.31,
       "near": null
     },
     {
       "asset": "NBIS",
       "label": "NBIS (Nebius)",
       "status": "WATCHING",
-      "price": 90.23,
-      "near": "90 (0.25% away)"
+      "price": 83.2,
+      "near": null
     },
     {
       "asset": "ALGO",
       "label": "ALGO",
       "status": "WATCHING",
-      "price": 0.096616,
+      "price": 0.097907,
       "near": null
     },
     {
       "asset": "STRK",
       "label": "STRK",
       "status": "WATCHING",
-      "price": 0.04071,
+      "price": 0.04149,
       "near": null
     },
     {
@@ -237,14 +237,14 @@
       "asset": "SPY",
       "label": "SPY (S&P 500 ETF)",
       "status": "WATCHING",
-      "price": 703.5,
-      "near": "715-720 (1.63% away)"
+      "price": 702.29,
+      "near": "715-720 (1.81% away)"
     },
     {
       "asset": "BUG",
       "label": "BUG & IBB (Cybersecurity & Biotech ETFs)",
       "status": "ACTIVE",
-      "price": 53.93,
+      "price": 53.89,
       "near": null
     },
     {
@@ -258,78 +258,78 @@
       "asset": "ENA",
       "label": "ENA (ENAUSDT.P)",
       "status": "WATCHING",
-      "price": 0.095576,
+      "price": 0.094134,
       "near": "0.092-0.1025 (IN ZONE)"
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "ACTIVE",
-      "price": 46506.5,
+      "price": 45660.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "ACTIVE",
-      "price": 46506.5,
+      "price": 45660.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "ACTIVE",
-      "price": 46506.5,
+      "price": 45660.5,
       "near": null
     },
     {
       "asset": "BTC",
       "label": "BTC (BTCUSDT.P)",
       "status": "ACTIVE",
-      "price": 46506.5,
-      "near": "46352.3 (0.33% away)"
+      "price": 45660.5,
+      "near": "46352.3 (1.52% away)"
     },
     {
       "asset": "BTC",
       "label": "BTC",
       "status": "WATCHING",
-      "price": 46506.5,
+      "price": 45660.5,
       "near": null
     },
     {
       "asset": "DOT",
       "label": "DOT (DOTUSDT.P)",
       "status": "ACTIVE",
-      "price": 0.54924,
-      "near": "0.5567 (1.36% away)"
+      "price": 0.53974,
+      "near": "0.5392 (0.10% away)"
     },
     {
       "asset": "DOT",
       "label": "DOT",
       "status": "ACTIVE",
-      "price": 0.54924,
-      "near": "0.55 (0.14% away)"
+      "price": 0.53974,
+      "near": "0.55 (1.90% away)"
     },
     {
       "asset": "CRCL",
       "label": "CRCL",
       "status": "WATCHING",
-      "price": 45.88,
+      "price": 44.37,
       "near": null
     },
     {
       "asset": "NQ",
       "label": "NQ / Micro NQ",
       "status": "WATCHING",
-      "price": 26032.25,
-      "near": "26330 (1.14% away)"
+      "price": 26093.75,
+      "near": "26330 (0.91% away)"
     },
     {
       "asset": "PEPE",
       "label": "PEPE (1000PEPEUSDT)",
       "status": "ACTIVE",
-      "price": 3.5040000000000002e-06,
-      "near": "3.57e-06-3.58e-06 (1.88% away)"
+      "price": 3.433e-06,
+      "near": null
     }
   ]
 }
